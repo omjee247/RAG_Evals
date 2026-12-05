@@ -1,13 +1,5 @@
-# RAG Pipeline
+# RAG Evaluation
 
-End-to-end Retrieval-Augmented Generation (RAG) implementations covering PDF ingestion, chunking, vector search, and PageIndex vectorless retrieval.
+Set up an evaluation workflow with LangSmith to test RAG chatbot quality instead of checking responses by hand.
 
-## Tech Stack
-- **Orchestration & LLM:** LangChain, Groq
-- **Embeddings & Vector Stores:** Sentence-Transformers, FAISS, ChromaDB, PageIndex
-- **Document Parsing:** PyPDF, PyMuPDF
-
-## Setup
-1. Install dependencies: `pip install -r requirements.txt` (or `uv sync`)
-2. Configure `GROQ_API_KEY` in `.env`
-3. Run `python app.py` or explore `notebook/` and `PageIndex_Vectorless_RAG.ipynb`.
+Loads web articles, builds Q&A test datasets in LangSmith, runs the RAG pipeline against them, and scores answer relevance, accuracy, and retrieval quality using LLM-as-a-Judge evaluators.
